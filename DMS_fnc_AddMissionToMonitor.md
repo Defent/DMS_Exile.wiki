@@ -6,56 +6,56 @@ Then it will return true if the info was added successfully, false otherwise.
 
 Usage:
 `
-[
-	_position,
 	[
+		_position,
 		[
-			_completionType1,
-			_completionArgs1,
-			_isAbsoluteCondition
+			[
+				_completionType1,
+				_completionArgs1,
+				_isAbsoluteCondition
+			],
+			[
+				_completionType2,
+				_completionArgs3,
+				_isAbsoluteCondition
+			],
+			...
+			[
+				_completionTypeN,
+				_completionArgsN,
+				_isAbsoluteCondition
+			],
 		],
 		[
-			_completionType2,
-			_completionArgs3,
-			_isAbsoluteCondition
+			_timeStarted,
+			_timeUntilFail
 		],
-		...
 		[
-			_completionTypeN,
-			_completionArgsN,
-			_isAbsoluteCondition
+			_AIUnitOrGroup1,
+			_AIUnitOrGroup2,
+			...,
+			_AIUnitOrGroupN
 		],
-	],
-	[
-		_timeStarted,
-		_timeUntilFail
-	],
-	[
-		_AIUnitOrGroup1,
-		_AIUnitOrGroup2,
-		...,
-		_AIUnitOrGroupN
-	],
-	[
-		[_cleanupObj1,_cleanupObj2,...,_cleanupObjN],
-		[_vehicle1,_vehicle2,...,_vehicleN],
 		[
-			[_crate1,_crate_loot_values1],
-			[_crate2,_crate_loot_values2]
+			[_cleanupObj1,_cleanupObj2,...,_cleanupObjN],
+			[_vehicle1,_vehicle2,...,_vehicleN],
+			[
+				[_crate1,_crate_loot_values1],
+				[_crate2,_crate_loot_values2]
+			]
+		],
+		[_missionName,_msgWIN,_msgLose],
+		_markers,
+		_side,
+		_difficulty,
+		_missionEvents,
+		[
+			_onSuccessScript,			// (OPTIONAL) Array of code or string to be executed on mission completion (in addition to regular code). Each element should be an array in the form [_params, _code].
+			_onFailScript,				// (OPTIONAL) Array of code or string to be executed on mission failure (in addition to regular code). Each element should be an array in the form [_params, _code].
+			_onMonitorStart,			// (OPTIONAL) Code to run when the monitor starts to check the mission status. The passed parameter (_this) is the mission data array itself.
+			_onMonitorEnd				// (OPTIONAL) Code to run when the monitor is done with checking the mission status. The passed parameter (_this) is the mission data array itself.
 		]
-	],
-	[_missionName,_msgWIN,_msgLose],
-	_markers,
-	_side,
-	_difficulty,
-	_missionEvents,
-	[
-		_onSuccessScript,			// (OPTIONAL) Array of code or string to be executed on mission completion (in addition to regular code). Each element should be an array in the form [_params, _code].
-		_onFailScript,				// (OPTIONAL) Array of code or string to be executed on mission failure (in addition to regular code). Each element should be an array in the form [_params, _code].
-		_onMonitorStart,			// (OPTIONAL) Code to run when the monitor starts to check the mission status. The passed parameter (_this) is the mission data array itself.
-		_onMonitorEnd				// (OPTIONAL) Code to run when the monitor is done with checking the mission status. The passed parameter (_this) is the mission data array itself.
-	]
-] call DMS_fnc_AddMissionToMonitor;
+	] call DMS_fnc_AddMissionToMonitor;
 `
 
 
@@ -108,29 +108,29 @@ Keep in mind that if you want to define any of the above 4 optional parameters, 
 
 Example (from [the "Armed Bandits" mission](https://github.com/Defent/DMS_Exile/blob/master/%40ExileServer/addons/a3_dms/missions/bandit/bandits.sqf#L137-L161) :
 `
-_added =
-[
-	_pos,
+	_added =
 	[
+		_pos,
 		[
-			"kill",
-			_group
+			[
+				"kill",
+				_group
+			],
+			[
+				"playerNear",
+				[_pos,DMS_playerNearRadius]
+			]
 		],
 		[
-			"playerNear",
-			[_pos,DMS_playerNearRadius]
-		]
-	],
-	[
-		_time,
-		(DMS_MissionTimeOut select 0) + random((DMS_MissionTimeOut select 1) - (DMS_MissionTimeOut select 0))
-	],
-	_missionAIUnits,
-	_missionObjs,
-	[_missionName,_msgWIN,_msgLOSE],
-	_markers,
-	_side,
-	_difficulty,
-	[]
-] call DMS_fnc_AddMissionToMonitor;
+			_time,
+			(DMS_MissionTimeOut select 0) + random((DMS_MissionTimeOut select 1) - (DMS_MissionTimeOut select 0))
+		],
+		_missionAIUnits,
+		_missionObjs,
+		[_missionName,_msgWIN,_msgLOSE],
+		_markers,
+		_side,
+		_difficulty,
+		[]
+	] call DMS_fnc_AddMissionToMonitor;
 `

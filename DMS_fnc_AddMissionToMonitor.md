@@ -1,11 +1,11 @@
-Author: eraser1
+``Author: eraser1
 
 General information:
 This function parses and adds mission information to "DMS_Mission_Arr" for Mission Monitoring.
 Then it will return true if the info was added successfully, false otherwise.
 
 Usage:
-	`
+
 	[
 		_position,
 		[
@@ -56,7 +56,7 @@ Usage:
 			_onMonitorEnd				// (OPTIONAL) Code to run when the monitor is done with checking the mission status. The passed parameter (_this) is the mission data array itself.
 		]
 	] call DMS_fnc_AddMissionToMonitor;
-	`
+
 
 
 Parameters:
@@ -107,7 +107,7 @@ Keep in mind that if you want to define any of the above 4 optional parameters, 
 
 
 Example (from [the "Armed Bandits" mission](https://github.com/Defent/DMS_Exile/blob/master/%40ExileServer/addons/a3_dms/missions/bandit/bandits.sqf#L137-L161) :
-	`
+
 	_added =
 	[
 		_pos,
@@ -133,4 +133,3 @@ Example (from [the "Armed Bandits" mission](https://github.com/Defent/DMS_Exile/
 		_difficulty,
 		[]
 	] call DMS_fnc_AddMissionToMonitor;
-	`

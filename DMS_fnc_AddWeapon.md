@@ -41,7 +41,7 @@ Example 1 (from [DMS_fnc_SpawnAISoldier](https://github.com/Defent/DMS_Exile/blo
 
 ```[_unit, _weapon, 6 + floor(random 3)] call DMS_fnc_AddWeapon;```
 
-
+<br>
 
 Example 2 (adds a zafir and 2-3 boxes of tracer ammo to "_unit"):
 ```[_unit, "LMG_Zafir_F", 2 + floor(random 2), "150Rnd_762x54_Box_Tracer"] call DMS_fnc_AddWeapon;```

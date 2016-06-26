@@ -3,7 +3,7 @@ Author: eraser1
 Based off of BIS_fnc_AddWeapon
 
 
-General information: This function will add a specified weapon to a unit, as well as magazines (if specified to do so). This function does not return anything.
+General information: This function will add a specified weapon to a unit, as well as magazines (if specified to do so). No return value.
 
 ##Usage:
 

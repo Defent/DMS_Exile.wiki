@@ -1,4 +1,4 @@
-``Author: eraser1
+Author: eraser1
 
 General information:
 This function parses and adds mission information to "DMS_Mission_Arr" for Mission Monitoring.

@@ -82,7 +82,7 @@ Parameters:
 `_vehicleX` < OBJECT > defines a mission reward vehicle. These vehicles are locked and invincible until the mission completes, when it will either be unlocked if the mission is successful, or deleted otherwise.
 
 
-`_crateX` < OBJECT > and `_crate_loot_values1` <ANY> respectively define the crate object and the loot to spawn inside of it. Keep in mind that the "crate" object doesn't have to be an actual crate; it can also be a vehicle, or anything else that can hold gear. See ["DMS_fnc_FillCrate"](https://github.com/Defent/DMS_Exile/wiki/DMS_fnc_FillCrate) for more info.
+`_crateX` < OBJECT > and `_crate_loot_values1` < ANY > respectively define the crate object and the loot to spawn inside of it. Keep in mind that the "crate" object doesn't have to be an actual crate; it can also be a vehicle, or anything else that can hold gear. See ["DMS_fnc_FillCrate"](https://github.com/Defent/DMS_Exile/wiki/DMS_fnc_FillCrate) for more info.
 
 
 `_missionName` < STRING > defines the "name" of the mission. eg: "Armed Bandits", "Mercenary Group", "Construction Site", etc. It is also the title of any mission related messages broadcasted to players.

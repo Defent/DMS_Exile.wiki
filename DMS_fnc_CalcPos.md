@@ -5,7 +5,7 @@ General information:
 This function will calculate a position given a center position and an offset and return the value as a 3D position.
 
 
-Usage:
+##Usage:
 
 		[
 			_positionOrObject,

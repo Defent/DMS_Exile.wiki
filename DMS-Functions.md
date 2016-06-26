@@ -1,8 +1,8 @@
 This page lists all DMS functions (sorted alphabetically).
 
-* DMS_fnc_AddMissionToMonitor
-* DMS_fnc_AddMissionToMonitor_Static
-* DMS_fnc_AddWeapon
+* [DMS_fnc_AddMissionToMonitor](https://github.com/Defent/DMS_Exile/wiki/DMS_fnc_AddMissionToMonitor)
+* [DMS_fnc_AddMissionToMonitor_Static](https://github.com/Defent/DMS_Exile/wiki/DMS_fnc_AddMissionToMonitor_Static)
+* [DMS_fnc_AddWeapon](https://github.com/Defent/DMS_Exile/wiki/DMS_fnc_AddWeapon)
 * DMS_fnc_AILocalityManager
 * DMS_fnc_BroadcastMissionStatus
 * DMS_fnc_CalcPos

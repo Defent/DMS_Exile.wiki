@@ -1,4 +1,4 @@
-Welcome to the DMS wiki!
+Welcome to the DMS wiki (this wiki is currently incomplete)!
 
 DMS was written from the ground up to be a lightweight, efficient, secure, and highly customizable AI mission addon for Exile. It is currently one of the most popular server-side addons for the Exile mod, and we (DMS authors) strive to make it even better.
 

@@ -73,7 +73,7 @@ Parameters:
 `_timeUntilFail` <NUMBER> is how much time (in seconds) it takes for the mission to fail. As with `_timeStarted`, this can be left nil and the function will automatically choose a time based off of `DMS_MissionTimeOut` config values.
 
 
-`_AIUnitOrGroup1` <OBJECT> or <GROUP> defines an AI unit or a group that has been spawned to this mission. These units are used for showing on the map the # of remaining AI (if enabled to do so in the config).
+`_AIUnitOrGroupX` <OBJECT> or <GROUP> defines an AI unit or a group that has been spawned to this mission. These units are used for showing on the map the # of remaining AI (if enabled to do so in the config).
 
 
 `_cleanupObjX` <OBJECT> defines an object that should be cleaned up when the mission ends. Any props/buildings spawned for the mission should be listed here.

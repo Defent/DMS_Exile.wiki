@@ -61,7 +61,7 @@ Usage:
 
 Parameters:
 
-`_position` <ARRAY> is the location of the mission (in positionATL).
+`_position` < ARRAY > is the location of the mission (in positionATL).
 
 
 `_completionTypeX` <STRING>, `_completionArgsX` <ANY>, and `_isAbsoluteCondition` <BOOLEAN> describe mission completion requirements. See "DMS_fnc_MissionSuccessState" (LINK NEEDED) for more info.

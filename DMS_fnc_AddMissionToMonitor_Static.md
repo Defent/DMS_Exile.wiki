@@ -64,7 +64,7 @@ Usage:
 	] call DMS_fnc_AddMissionToMonitor_Static;
 
 
-
+<br><br>
 Parameters:
 
 `_position` < ARRAY > is the location of the mission (in positionATL).
@@ -116,7 +116,7 @@ Parameters:
 
 
 
-
+<br><br>
 OPTIONAL PARAMETERS:
 
 
@@ -135,7 +135,7 @@ OPTIONAL PARAMETERS:
 Keep in mind that if you want to define any of the above 4 optional parameters, it must be defined inside of an array that  contains each of the 4 parameters.
 
 
-
+<br><br><br>
 Example (from [the Saltflats "Mercenary Base" mission](https://github.com/Defent/DMS_Exile/blob/master/%40ExileServer/addons/a3_dms/missions/static/saltflats.sqf#L225-L250)):
 
 		_added =

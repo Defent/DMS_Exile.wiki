@@ -14,7 +14,7 @@ Usage:
         ] call DMS_fnc_AddWeapon;
 
 
-
+<br><br>
 Parameters:
 ```_unit``` < object >: The unit that is to receive the weapon (and magazines).
 
@@ -25,14 +25,14 @@ Parameters:
 ```_magazineCount``` < scalar >: Number of magazines to be added.
 
 
-
+<br><br>
 Optional Parameter:
 
 ```_magClassname``` < string >: The classname of the magazine to be added.
 
 
 
-
+<br><br><br>
 Examples:
 
 

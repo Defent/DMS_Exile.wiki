@@ -4,7 +4,7 @@ General information:
 This function parses and adds mission information to "DMS_Mission_Arr" for Mission Monitoring.
 Then it will return true if the info was added successfully, false otherwise.
 
-Usage:
+##Usage:
 
 	[
 		_position,
@@ -59,7 +59,7 @@ Usage:
 
 
 <br><br>
-Parameters:
+##Parameters:
 
 `_position` < ARRAY > is the location of the mission (in positionATL).
 
@@ -107,8 +107,8 @@ Parameters:
 
 
 
-<br>
-OPTIONAL PARAMETERS:
+<br><br>
+###OPTIONAL PARAMETERS:
 
 
 `_onSuccessScript` < ARRAY > is a two part array defined as `[_params, _code]`. The variable `_params` is passed to a function defined as `_code`, which is run if/when the mission is completed successfully. Default: []
@@ -127,7 +127,7 @@ Keep in mind that if you want to define any of the above 4 optional parameters, 
 
 
 <br><br>
-Example (from [the "Armed Bandits" mission](https://github.com/Defent/DMS_Exile/blob/master/%40ExileServer/addons/a3_dms/missions/bandit/bandits.sqf#L137-L161)):
+##Example (from [the "Armed Bandits" mission](https://github.com/Defent/DMS_Exile/blob/master/%40ExileServer/addons/a3_dms/missions/bandit/bandits.sqf#L137-L161)):
 
 	_added =
 	[

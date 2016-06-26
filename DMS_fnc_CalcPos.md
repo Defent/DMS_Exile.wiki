@@ -20,7 +20,7 @@ Usage:
 
 <br><br>
 ## Examples
-* Example 1 (from [DMS_fnc_SetRelPositions](https://github.com/Defent/DMS_Exile/blob/master/%40ExileServer/addons/a3_dms/scripts/fn_SetRelPositions.sqf#L34):<br> ```private _objPos = [_newCPos,_relpos] call DMS_fnc_CalcPos;```
+* Example 1 (from [DMS_fnc_SetRelPositions](https://github.com/Defent/DMS_Exile/blob/master/%40ExileServer/addons/a3_dms/scripts/fn_SetRelPositions.sqf#L34)):<br> ```private _objPos = [_newCPos,_relpos] call DMS_fnc_CalcPos;```
 
 
 <br><br>

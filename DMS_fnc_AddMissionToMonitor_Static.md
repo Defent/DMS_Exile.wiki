@@ -1,7 +1,7 @@
 Author: eraser1
 
 General information:
-This function parses and adds mission information to "DMS_Mission_Arr" for Mission Monitoring.
+This function parses and adds mission information to "DMS_StaticMission_Arr" for Mission Monitoring.
 Then it will return true if the info was added successfully, false otherwise.
 
 ##Usage:

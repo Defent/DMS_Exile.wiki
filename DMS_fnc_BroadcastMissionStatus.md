@@ -1,6 +1,6 @@
 Author: eraser1
 
-General Information: This function will broadcast a message to all clients.
+General Information: This function will broadcast a message to all clients. No return value.
 
 <br>
 ##Usage:

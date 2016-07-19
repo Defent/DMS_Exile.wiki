@@ -4,7 +4,10 @@
 
 
 ### Main Branch
-### July 18, 2016 (10:00 AM CST-America):
+### July 19, 2016 (10:35 AM CST-America):
+* Fixed an issue where AI groups would be offloaded while its units were still being spawned when using ```DMS_SpawnMissions_Scheduled```.
+
+### July 19, 2016 (10:00 AM CST-America):
 * Reduce minimum surface normal on Tanoa
 * Reduce minimum distance to nearest object requirement for "construction" and "mercbase" missions.
 * Reduced default value for ```_nearestObjectMinDistance``` parameter in the "DMS_fnc_findSafePos" function.

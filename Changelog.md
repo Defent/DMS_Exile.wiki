@@ -4,6 +4,21 @@
 
 
 ### Main Branch
+### July 26, 2016 (9:30 PM CST-America):
+* **NEW CONFIG VALUE**
+
+		DMS_RandomBanditMissionsOnStart
+* You can now spawn a number of (random) bandit missions on server start, so players don't have to wait for missions to spawn.
+* The paratroopers monitor is added to the thread system before any initial missions are spawned.
+* Increased poptab reward of underwater_stash to 25,000 (from 15,000). The mission is a bit more annoying/difficult than I planned (thanks ArmA).
+* Exile flyover groups should now be ignored by the DMS locality manager, as well as the freeze manager.
+* Updated the usage section for "DMS_fnc_FindSafePos" (my bad).
+* Both AI and AI vehicles are now frozen.
+* Reduced the default minimum distance parameter for "DMS_fnc_FindSafePos" from 25 to 5 in "DMS_fnc_MissionParams".
+* Cargo contents of AI vehicles should now be empty (oops).
+* Updated "DMS_fnc_SpawnHeliReinforcement" to properly match correct usage of "DMS_fnc_FindSafePos_inRange". (double oops)
+
+
 ### July 19, 2016 (10:35 AM CST-America):
 * Fixed an issue where AI groups would be offloaded while its units were still being spawned when using ```DMS_SpawnMissions_Scheduled```.
 

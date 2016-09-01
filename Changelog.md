@@ -4,6 +4,19 @@
 
 
 ### Main Branch
+### September 1, 2016 (2:45 PM CST-America):
+* Updated "medical.sqf" mission to use "DMS_BoxMeds", and it will now spawn an Exile Ural.
+* Underwater stash: Changed classname for the diver gear box on the coast so that players can't load it onto a vehicle (thanks Dave)
+* Underwater stash: Another attempt to try and prevent the divers from wandering.
+* Rewrote the freeze manager: It should no longer freeze players (not sure how or why that happened). It will also now mark groups that shouldn't be frozen using "DMS_AllowFreezing", so checking groups should be faster. The function also now manages all groups in a single loop, so "DMS_FrozenAIGroups" is now removed.
+* Physics simulation for AI bodies will be disabled 5 seconds after death. This should help a little bit with performance (especially with lots of bodies)
+* AI aircraft should no longer freeze mid-air, physics simulations will be disabled 30 seconds after destruction. 5 seconds for all other vehicles.
+* Proper variables and eventhandlers should now be applied to AI vehicles after they are unlocked for players (if you decide to do so).
+* Players should no longer be punished with roadkill penalties if they use a mine to kill AI (thanks Vish)
+* Compatibility with latest Exile version (remove "ExileServerLoneWolfGroup")
+* "easy" AI will no longer have visibility raycasts
+* AI vehicles should no longer have TI or NVG (if configured to do so through Exile configs).
+
 ### July 26, 2016 (9:30 PM CST-America):
 * **NEW CONFIG VALUE**
 

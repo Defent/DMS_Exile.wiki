@@ -4,6 +4,9 @@
 
 
 ### Main Branch
+### September 5, 2016 (11:15 PM CST-America):
+* AI bodies will no longer have disabled physics simulation because it also affects looting...
+
 ### September 1, 2016 (2:45 PM CST-America):
 * Updated "medical.sqf" mission to use "DMS_BoxMeds", and it will now spawn an Exile Ural.
 * Underwater stash: Changed classname for the diver gear box on the coast so that players can't load it onto a vehicle (thanks Dave)

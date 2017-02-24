@@ -14,4 +14,4 @@ Hopefully this wiki will serve to improve your understanding of DMS and its func
 
 [DMS Functions](https://github.com/Defent/DMS_Exile/tree/master/%40ExileServer/addons/a3_dms/scripts)
 
-[Changelog](https://github.com/Defent/DMS_Exile#changelog)
+[Changelog](https://github.com/Defent/DMS_Exile/wiki/Changelog)

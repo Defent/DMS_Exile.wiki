@@ -4,6 +4,32 @@
 
 
 ### Main Branch
+### February 23, 2017 (6:45 PM CST-America):
+* **NEW CONFIG VALUES**
+
+		DMS_ResetMissionTimeoutOnKill
+		DMS_ResetStaticMissionTimeoutOnKill
+		DMS_SpecialMissions
+		DMS_AI_NamingType
+		DMS_AI_FirstNames
+		DMS_AI_LastNames
+		DMS_ConfigLoaded
+* **Config value DMS_AI_UseRealNames _REMOVED_**
+* **NEW** "Special" Missions: You can specify these missions to spawn with only a certain number of players and/or number of times per restart and/or a given time after the previous mission spawn. Please try it out and report any issues!
+* You can now use your own AI names by configuring `DMS_AI_NamingType`, `DMS_AI_FirstNames`, and `DMS_AI_LastNames`!
+* Mission fail timers will now reset when AI are killed. This should severely mitigate the number of cases where players would start working on a mission from long range and the mission despawns. (This feature can be disabled by changing `DMS_ResetMissionTimeoutOnKill` and/or `DMS_ResetStaticMissionTimeoutOnKill`.)
+* Added a missing line from ["fn_ImportFromM3E.sqf"](https://github.com/Defent/DMS_Exile/blob/master/%40ExileServer/addons/a3_dms/scripts/fn_ImportFromM3E.sqf) - this fixes the issue where the objects spawned by the function would not be returned (as documented). This fix should now allow missions to be cleaned up properly.
+* Removed support for redundant "unarmed" class from ["fn_SpawnAISoldier.sqf"](https://github.com/Defent/DMS_Exile/blob/master/%40ExileServer/addons/a3_dms/scripts/fn_SpawnAISoldier.sqf) - the same results can be achieved using the `_customGearSet` parameter.
+* Added "Extra Checking" for weapon attachments in ["fn_SpawnAISoldier.sqf"](https://github.com/Defent/DMS_Exile/blob/master/%40ExileServer/addons/a3_dms/scripts/fn_SpawnAISoldier.sqf) - DMS will no longer attempt to randomly select an optic/accessory/bipod that isn't compatible with the unit's weapon. This check can be disabled by removing/commenting out the preprocessor definition (`#define USE_EXTRA_CHECKING 1`) at the top.
+* Slight changes to a couple missions: the pincode displayed on mission completion would not include the preceding zero(es) if the pincode was less than 1000. Three missions were changed:
+
+		nedcar_mission.sqf
+		nedhatchback_mission.sqf
+		thieves.sqf
+* Various logical optimizations of both "Mission Monitors", removed redundant `_count` check from ["fn_SpawnAIGroup.sqf"](https://github.com/Defent/DMS_Exile/blob/master/%40ExileServer/addons/a3_dms/scripts/fn_SpawnAIGroup.sqf).
+* Removed "Infinite Ammo" eventhandler from AI.
+* Updated documentation for ["fn_OnKilled.sqf"](https://github.com/Defent/DMS_Exile/blob/master/%40ExileServer/addons/a3_dms/scripts/fn_OnKilled.sqf) (it was severely out-of-date).
+
 ### September 5, 2016 (11:15 PM CST-America):
 * AI bodies will no longer have disabled physics simulation because it also affects looting...
 

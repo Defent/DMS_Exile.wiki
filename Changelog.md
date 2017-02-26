@@ -1,9 +1,14 @@
 # DMS Changelog
 
 
-
-
 ### Main Branch
+### February 25, 2017 (10:30 PM CST-America):
+* Fixed the issue where "custom" was being recognized as an invalid AI class. Thanks to [Kurewe](http://www.exilemod.com/profile/18022-kurewe/) for reporting this!
+* Tweaked the exact point at which equipment and default items are added to ensure the unit actually receives those items.
+* Slightly reorganized the spacing/layout of applying AI attributes (skill, variables and the like) to produce a better visual flow of logic (basically I organized the code to make more sense).
+* Removed redundant "build: passing" badge from the [readme](https://github.com/Defent/DMS_Exile/blob/master/README.md).
+
+
 ### February 23, 2017 (6:45 PM CST-America):
 * **NEW CONFIG VALUES**
 

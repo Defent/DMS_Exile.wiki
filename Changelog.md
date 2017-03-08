@@ -2,6 +2,10 @@
 
 
 ### Main Branch
+### March 8, 2017 (5:45 PM CST-America):
+* Fixed some logic that prevented special missions from spawning. Thanks to [Jerry Cornelius](http://www.exilemod.com/profile/85336-jerry-cornelius) for the details!
+
+
 ### February 25, 2017 (10:30 PM CST-America):
 * Fixed the issue where "custom" was being recognized as an invalid AI class. Thanks to [Kurewe](http://www.exilemod.com/profile/18022-kurewe/) for reporting this!
 * Tweaked the exact point at which equipment and default items are added to ensure the unit actually receives those items.

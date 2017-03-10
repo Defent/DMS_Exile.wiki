@@ -2,6 +2,9 @@
 
 
 ### Main Branch
+### March 10, 2017 (5:50 PM CST-America):
+* Fixed an issue where units would not be spawned in turret seats (mostly FFV positions). Thanks to [xDaVIRUS](http://www.exilemod.com/profile/78910-xdavirus/) for reporting the issue.
+
 ### March 8, 2017 (5:45 PM CST-America):
 * Fixed some logic that prevented special missions from spawning. Thanks to [Jerry Cornelius](http://www.exilemod.com/profile/85336-jerry-cornelius) for the details!
 

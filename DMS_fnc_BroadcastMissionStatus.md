@@ -3,7 +3,8 @@ Author: eraser1
 General Information: This function will broadcast a message to all clients. No return value.
 
 <br>
-##Usage:
+
+## Usage:
 
 		[
 			_messageTitle,
@@ -26,13 +27,16 @@ General Information: This function will broadcast a message to all clients. No r
 
 <br><br>
 ## Examples:
-* Example 1: ```["Mercenary Group", ["#ff0000","The Mercenary Group packed up and ran away!"]] call DMS_fnc_BroadcastMissionStatus;```
+* Example 1:
+```["Mercenary Group", ["#ff0000","The Mercenary Group packed up and ran away!"]] call DMS_fnc_BroadcastMissionStatus;```
 <br>
-* Example 2 (restart message): ```["SERVER RESTART", ["#ff0000","Server restart in 5 minutes! Log out now!"]]call DMS_fnc_BroadcastMissionStatus;```
+
+* Example 2 (restart message):
+```["SERVER RESTART", ["#ff0000","Server restart in 5 minutes! Log out now!"]]call DMS_fnc_BroadcastMissionStatus;```
 
 
 <br><br>
-####Related Configs:
+#### Related Configs:
 * DMS_PlayerNotificationTypes
 * DMS_standardHint_Title_Size
 * DMS_standardHint_Title_Font

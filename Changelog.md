@@ -2,6 +2,14 @@
 
 
 ### Main Branch
+
+### September 2, 2017 (12:40 PM CST-America):
+* **NEW CONFIG VALUE:** `DMS_DefaultSmokeClassname`
+* You can now define a custom smoke classname on a specific crate by setting "DMS_CrateSmokeClassname".
+* Default smoke classname is defined using `DMS_DefaultSmokeClassname` in the main config.
+* Remove dynamic simulation code, apparently it causes issues with missions not timing out. Thanks MGTDB.
+* Use `uiSleep` instead of `sleep` in driver/gunner switch code onKilled.
+
 ### March 10, 2017 (5:50 PM CST-America):
 * Fixed an issue where units would not be spawned in turret seats (mostly FFV positions). Thanks to [xDaVIRUS](http://www.exilemod.com/profile/78910-xdavirus/) for reporting the issue.
 

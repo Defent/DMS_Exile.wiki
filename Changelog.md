@@ -3,6 +3,11 @@
 
 ### Main Branch
 
+### February 12, 2018 (11:59 PM CST-America):
+* Found and Fixed the issue causing static missions to spawn even though the limit set by `DMS_MaxStaticMissions` was reached. The issue was caused by the "spawn delay" system that delayed the spawn of a static mission by 60 seconds every time a player was nearby. In hindsight, this system is redundant and is now removed.
+* The `_onEndingScripts` array can now be "partially" defined, and will no longer cause a mission to error out if fewer than all 4 are defined.
+* A plethora of minor optimizations.
+
 ### September 2, 2017 (12:40 PM CST-America):
 * **NEW CONFIG VALUE:** `DMS_DefaultSmokeClassname`
 * You can now define a custom smoke classname on a specific crate by setting "DMS_CrateSmokeClassname".

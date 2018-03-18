@@ -1,7 +1,20 @@
 # DMS Changelog
 
 
-### Main Branch
+## RC
+### March 18, 2018 (5:15 PM CST-America):
+* New config option `DMS_BasesToImportOnServerStart_3DEN`.
+* **Predefined mission locations have been changed, older versions will no longer work**
+* You can now "predefine" mission locations as a set of positions with different radii, and missions will spawn in those "circles".
+* New function `DMS_fnc_ShuffleNewArray` for shuffling an array without modifying the original.
+* Some code moved to pre-Init from post-Init.
+* You can now specify buildings to enable/disable simulation (allowing you to open/close doors) for the old M3E exports. Existing buildings have been updated (there may be some in the static bases that aren't updated).
+* Clients will always log when AI have been offloaded to them. However, they will only receive a message in chat if the appropriate setting has been enabled.
+* Fixed the special mission spawning logic so that the player count limits set are actually accurate.
+* Fixed the "runaway AI killer" logic so that it actually kills AI that are far away.
+
+
+## Main Branch
 
 ### February 12, 2018 (11:59 PM CST-America):
 * Found and Fixed the issue causing static missions to spawn even though the limit set by `DMS_MaxStaticMissions` was reached. The issue was caused by the "spawn delay" system that delayed the spawn of a static mission by 60 seconds every time a player was nearby. In hindsight, this system is redundant and is now removed.

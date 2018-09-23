@@ -5,7 +5,7 @@ Based off of BIS_fnc_AddWeapon
 
 General information: This function will add a specified weapon to a unit, as well as magazines (if specified to do so). No return value.
 
-##Usage:
+## Usage:
 
         [
             _unit,
@@ -16,7 +16,7 @@ General information: This function will add a specified weapon to a unit, as wel
 
 
 <br><br>
-##Parameters:
+## Parameters:
 ```_unit``` < object >: The unit that is to receive the weapon (and magazines).
 
 
@@ -27,14 +27,14 @@ General information: This function will add a specified weapon to a unit, as wel
 
 
 <br><br>
-###Optional Parameter:
+### Optional Parameter:
 
 ```_magClassname``` < string >: The classname of the magazine to be added.
 
 
 
 <br><br><br>
-##Examples:
+## Examples:
 
 
 Example 1 (from [DMS_fnc_SpawnAISoldier](https://github.com/Defent/DMS_Exile/blob/master/%40ExileServer/addons/a3_dms/scripts/fn_SpawnAISoldier.sqf#L190)):

@@ -15,7 +15,6 @@ This function will calculate a position given a center position and an offset an
 <br><br>
 ## Parameters
 * ```_positionOrObject``` < OBJECT > or < ARRAY > (position): The center
-<br>
 * ```_relativePosition``` < ARRAY > (position): The offset.
 
 <br><br>

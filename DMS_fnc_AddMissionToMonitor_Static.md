@@ -4,7 +4,7 @@ General information:
 This function parses and adds mission information to "DMS_StaticMission_Arr" for Mission Monitoring.
 Then it will return true if the info was added successfully, false otherwise.
 
-##Usage:
+## Usage:
 
 	[
 		_position,
@@ -65,7 +65,7 @@ Then it will return true if the info was added successfully, false otherwise.
 
 
 <br><br>
-##Parameters:
+## Parameters:
 
 `_position` < ARRAY > is the location of the mission (in positionATL).
 
@@ -117,7 +117,7 @@ Then it will return true if the info was added successfully, false otherwise.
 
 
 <br><br>
-###OPTIONAL PARAMETERS:
+### OPTIONAL PARAMETERS:
 
 
 `_onSuccessScript` < ARRAY > is a two part array defined as `[_params, _code]`. The variable `_params` is passed to a function defined as `_code`, which is run if/when the mission is completed successfully. Default: []
@@ -136,7 +136,7 @@ Keep in mind that if you want to define any of the above 4 optional parameters, 
 
 
 <br><br><br>
-##Example (from [the Saltflats "Mercenary Base" mission](https://github.com/Defent/DMS_Exile/blob/master/%40ExileServer/addons/a3_dms/missions/static/saltflats.sqf#L225-L250)):
+## Example (from [the Saltflats "Mercenary Base" mission](https://github.com/Defent/DMS_Exile/blob/master/%40ExileServer/addons/a3_dms/missions/static/saltflats.sqf#L225-L250)):
 
 		_added =
 		[
